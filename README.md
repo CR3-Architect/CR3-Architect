@@ -27,7 +27,7 @@ Software Engineer and Security Researcher focused on **cross-platform applicatio
 | :--- | :--- | :--- |
 | **[Arknov Technologies](https://arknov.com)** | Agency | Remote-first creative design and engineering agency building brand systems, web & mobile apps, AI tools, and hardened systems. |
 | **Arknov IDE** | Developer Tool | Agentic AI coding environment supporting Windows, macOS (Intel & Apple Silicon), and Linux CLI. |
-| **[Arknov Library](https://freegloballibrary.com)** | Open Resources | Curated collection of open computer science and coding books and references. |
+| **[Arknov Library](https://t.me/arknovLibrary)** | Open Resources | Curated collection of open computer science and coding books and references. |
 | **VaultPro & BridgeDrop** | Utilities | Local data security and cable-free cross-OS file transfer tools. |
 | **[Developer Community](https://t.me/arknov_community)** | Community | 4,000+ developers following live commits, technical releases, and updates on Telegram. |
 
